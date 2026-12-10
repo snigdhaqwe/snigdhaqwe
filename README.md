@@ -34,7 +34,7 @@ I'm transitioning into Data Analytics and building practical skills in Python, S
 - 🚀 Passionate about continuous learning.
 
 ---
-
+![snake gif](https://github.com/snigdhaqwe/snigdhaqwe/blob/output/github-snake-dark.svg)
 ## 🛠️ My Skills
 
 ### Programming and Analytics
