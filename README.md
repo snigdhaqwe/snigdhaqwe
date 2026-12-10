@@ -18,7 +18,15 @@
 ## 💜 About Me
 
 <div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding animation"/>
+
+### 💜 A LITTLE MOTIVATION
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=FF79C6&center=true&vCenter=true&width=650&lines=Dream+Big.;Stay+Curious.;Keep+Learning.;Turn+Data+into+Insights!" />
+
+### ✨ "Consistency beats perfection. Keep learning. Keep growing."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:BD00FF,100:6A00F4&height=120&section=footer" width="100%"/>
+
 </div>
 
 Hello! I'm **Snigdha Patel**, an IT professional with 8 years of experience in Service Desk and Technical Support.
