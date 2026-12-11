@@ -85,19 +85,41 @@ I'm transitioning into Data Analytics and building practical skills in Python, S
 ---
 
 
-<!-- GitHub Profile Statistics -->
+<!-- ======================================= -->
+<!--       📊 GITHUB PROFILE STATISTICS     -->
+<!-- ======================================= -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">📊 GitHub Profile Statistics</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=snigdhaqwe&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&rank_icon=github" 
+  height="180" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snigdhaqwe&layout=compact&langs_count=8&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=c9d1d9" 
+  height="180" />
+</p>
 
-  <!-- GitHub Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=snigdhaqwe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180"/>
+<!-- GitHub Streak Statistics -->
 
-  <!-- Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snigdhaqwe&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=snigdhaqwe&theme=tokyonight&hide_border=true&background=1a1b27&stroke=70a5fd&ring=bf91f3&fire=ff6e96&currStreakLabel=70a5fd" 
+  width="70%" />
+</p>
+
+<!-- GitHub Trophies -->
+
+<h2 align="center">🏆 GitHub Trophies</h2>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=snigdhaqwe&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" 
+  width="100%" />
+</p>
+
+<!-- ======================================= -->
+<!--             END STATISTICS             -->
+<!-- ======================================= -->
 
 <br/>
 
@@ -123,19 +145,20 @@ I'm transitioning into Data Analytics and building practical skills in Python, S
 
 ---
 
-<!-- Contribution Activity Graph -->
+<!-- 📈 Contribution Activity -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
   <a href="https://github.com/snigdhaqwe">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=snigdhaqwe&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
-      alt="GitHub Contribution Activity Graph"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=snigdhaqwe&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
+      alt="Snigdha's GitHub Contribution Activity"
       width="100%"
     />
   </a>
 </p>
+
 
 
 ## 🤝 Connect With Me
