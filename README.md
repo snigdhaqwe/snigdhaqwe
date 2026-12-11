@@ -99,23 +99,6 @@ I'm transitioning into Data Analytics and building practical skills in Python, S
   height="180" />
 </p>
 
-<!-- GitHub Streak Statistics -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=snigdhaqwe&theme=tokyonight&hide_border=true&background=1a1b27&stroke=70a5fd&ring=bf91f3&fire=ff6e96&currStreakLabel=70a5fd" 
-  width="70%" />
-</p>
-
-<!-- GitHub Trophies -->
-
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=snigdhaqwe&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" 
-  width="100%" />
-</p>
 
 <!-- ======================================= -->
 <!--             END STATISTICS             -->
