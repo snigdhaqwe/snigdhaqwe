@@ -84,13 +84,40 @@ I'm transitioning into Data Analytics and building practical skills in Python, S
 
 ---
 
-## 📊 GitHub Statistics
+
+<!-- GitHub Profile Statistics -->
+
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=snigdhaqwe&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <!-- GitHub Stats -->
+  <img src="https://github-readme-stats.vercel.app/api?username=snigdhaqwe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snigdhaqwe&layout=compact&theme=tokyonight&hide_border=true"/>
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snigdhaqwe&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+
+</div>
+
+<br/>
+
+<!-- GitHub Streak -->
+<h2 align="center">🔥 GitHub Streak</h2>
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=snigdhaqwe&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<br/>
+
+<!-- Contribution Graph -->
+<h2 align="center">📈 Contribution Activity</h2>
+
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=snigdhaqwe&theme=tokyo-night&hide_border=true" width="100%"/>
 
 </div>
 
