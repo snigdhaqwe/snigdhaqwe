@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,50:BD00FF,100:00D4FF&height=180&section=header&text=Snigdha%20Patel&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%]https://in.images.search.yahoo.com/search/images;_ylt=A2RTYCtVuxxrMQMA_YC7HAx.;_ylu=Y29sbwNhcC1zb3V0aGVhc3QtMQRwb3MDMQR2dGlkAwRzZWMDc2M-?p=women+coding+animation+.gif&fr=mcafee&imgurl=https%3A%2F%2Fi.gifer.com%2FA8gJ.gif"/>
+<img src="https://in.images.search.yahoo.com/search/images;_ylt=A2RTYCtVuxxrMQMA_YC7HAx.;_ylu=Y29sbwNhcC1zb3V0aGVhc3QtMQRwb3MDMQR2dGlkAwRzZWMDc2M-?p=women+coding+animation+.gif&fr=mcafee&imgurl=https%3A%2F%2Fi.gifer.com%2FA8gJ.gif"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=IT+Professional+%7C+8%2B+Years+Experience;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Open+to+Remote+Opportunities"/>
 
