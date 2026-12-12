@@ -5,12 +5,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=IT+Professional+%7C+8%2B+Years+Experience;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Open+to+Remote+Opportunities"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=IT+Professional+%7C+8%2B+Years+Experience;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Open+to+Remote+Opportunities"/>
-
-<br/>
-
 <img src="https://img.shields.io/badge/EXPERIENCE-8%2B%20YEARS-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CAREER-DATA%20ANALYTICS-00BFFF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/WORK-REMOTE-FF1493?style=for-the-badge"/>
